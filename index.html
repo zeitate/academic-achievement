@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name – Academic Portfolio</title>
+  <meta name="description" content="Academic portfolio of Your Name: education, publications, projects, awards, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#0b1220; --muted:#5b667a; --brand:#3b6df6; --bg:#ffffff; --card:#f6f8ff; }
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    .wrap{max-width:980px;margin:0 auto;padding:24px}
+    header{display:flex;gap:18px;align-items:center;padding:28px 0}
+    header img{width:88px;height:88px;border-radius:16px;object-fit:cover}
+    h1{font-size:2rem;margin:0} h2{margin:28px 0 10px;font-size:1.4rem}
+    .muted{color:var(--muted)} .tag{display:inline-block;background:var(--card);padding:6px 10px;border-radius:999px;font-size:.85rem;margin-right:6px}
+    nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #eef0f6;z-index:10}
+    nav .wrap{display:flex;gap:16px;flex-wrap:wrap}
+    nav a{color:var(--muted);text-decoration:none;padding:10px 0} nav a:hover{color:var(--brand)}
+    .grid{display:grid;gap:16px} @media(min-width:800px){.grid-2{grid-template-columns:1fr 1fr}}
+    .card{background:var(--card);padding:18px;border-radius:12px}
+    .btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600}
+    ul{padding-left:18px;margin:8px 0}
+    footer{margin:36px 0 12px;text-align:center;color:var(--muted);font-size:.9rem}
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a href="#awards">Awards</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <img src="https://via.placeholder.com/176x176.png?text=Photo" alt="Portrait of Your Name">
+    <div>
+      <h1>Your Name, MSc/PhD</h1>
+      <div class="muted">Researcher • Discipline (e.g., Machine Learning | Biomedical Engineering)</div>
+      <div style="margin-top:8px">
+        <span class="tag">Academic Excellence</span>
+        <span class="tag">Peer-Reviewed Publications</span>
+        <span class="tag">Open-Source Projects</span>
+      </div>
+      <div style="margin-top:12px">
+        <a class="btn" href="CV.pdf" target="_blank">Download CV (PDF)</a>
+        <a class="btn" style="background:#0ea5e9" href="https://scholar.google.com/" target="_blank">Google Scholar</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="grid grid-2">
+    <div>
+      <h2>About</h2>
+      <p>I am a <strong>Graduate Researcher</strong> at <em>Your University</em> focusing on <strong>your area</strong>. My work explores <em>topic</em> with applications in <em>application</em>. I value clear science, reproducibility, and impact.</p>
+    </div>
+    <div class="card">
+      <h2>At a Glance</h2>
+      <ul>
+        <li>GPA: 3.9/4.0 • Dean’s List (2023–2024)</li>
+        <li>3 first-author papers • 2 conference posters</li>
+        <li>Teaching Assistant: Course XYZ (2024)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <strong>M.Sc., Field</strong> — Your University (2023–2025) • Thesis: “Title of Thesis”
+      <br><strong>B.Sc., Field</strong> — University (2019–2023) • Honors, Summa Cum Laude
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Selected Publications</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Title of Paper</strong>, Journal/Conf (2024). <a href="#">PDF</a> • <a href="#">Code</a></li>
+        <li><strong>Paper Two</strong>, Journal/Conf (2023). <a href="#">PDF</a></li>
+        <li><strong>Preprint</strong>, arXiv (2025). <a href="#">arXiv</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="grid grid-2">
+    <div>
+      <h2>Projects</h2>
+      <div class="card">
+        <strong>Project Name</strong> — One-sentence summary of what it does and why it matters. <a href="#">GitHub</a>
+      </div>
+      <div class="card">
+        <strong>Project Two</strong> — Short description and role. <a href="#">Demo</a>
+      </div>
+    </div>
+    <div>
+      <h2>Teaching & Service</h2>
+      <div class="card">
+        <ul>
+          <li>TA: Course ABC, 2024</li>
+          <li>Reviewer: Conference XYZ</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="awards">
+    <h2>Awards</h2>
+    <div class="card">
+      <ul>
+        <li>Best Paper Award, Conf 2024</li>
+        <li>Graduate Scholarship, 2023–2025</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills" class="grid grid-2">
+    <div>
+      <h2>Skills</h2>
+      <div class="card">
+        <strong>Research:</strong> Experimental design, statistical analysis, literature synthesis<br>
+        <strong>Technical:</strong> Python, R, MATLAB, SQL, LaTeX, Git<br>
+        <strong>Tools:</strong> PyTorch, TensorFlow, Scikit-learn
+      </div>
+    </div>
+    <div>
+      <h2>References</h2>
+      <div class="card muted">Available upon request.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      Email: <a href="mailto:you@university.edu">you@university.edu</a> • LinkedIn: <a href="#">/in/yourname</a> • Location: City, Country
+    </div>
+  </section>
+
+  <footer>© <span id="y"></span> Your Name. Built with clean HTML/CSS. </footer>
+</div>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
